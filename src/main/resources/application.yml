@@ -22,3 +22,15 @@ spring:
 springdoc:
   swagger-ui:
     path: /swagger-ui.html
+
+build:
+  version: 1.0
+
+accounts:
+  message: "Welcome to EazyBank accounts related local APIs"
+  contactDetails:
+    name: "Abhinav Devkar"
+    email: "abhinavdevkar@hotmail.com"
+  onCallSupport:
+    - 798465641190
+    - 900011000999
