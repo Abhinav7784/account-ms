@@ -1,6 +1,7 @@
 
 server:
   port: 8080
+
 spring:
   application:
       name: accouts
@@ -19,12 +20,22 @@ spring:
       ddl-auto: update
     show-sql: true
 
+  config:
+    import:
+      - "application_qa.yml"
+      - "application_prod.yml"
+
+  profiles:
+    active:
+      - "qa"
+
 springdoc:
   swagger-ui:
     path: /swagger-ui.html
 
+
 build:
-  version: 1.0
+  version: 3.0
 
 accounts:
   message: "Welcome to EazyBank accounts related local APIs"

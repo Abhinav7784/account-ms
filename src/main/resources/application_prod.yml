@@ -1,0 +1,16 @@
+spring:
+  config:
+    activate:
+      on-profile: "prod"
+
+build:
+  version: 1.0
+
+accounts:
+  message: "Welcome to EazyBank accounts related Prod APIs"
+  contactDetails:
+    name: "Nick John"
+    email: "nickjohn@hotmail.com"
+  onCallSupport:
+    - 890890890890
+    - 098098098098
