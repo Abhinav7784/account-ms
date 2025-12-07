@@ -4,7 +4,9 @@ server:
 
 spring:
   application:
-      name: accouts
+    name: "accounts"
+  profiles:
+    active: "prod"
   datasource:
     url: jdbc:h2:mem:testdb
     driver-class-name: org.h2.Driver
@@ -19,29 +21,6 @@ spring:
     hibernate:
       ddl-auto: update
     show-sql: true
-
   config:
-    import:
-      - "application_qa.yml"
-      - "application_prod.yml"
+    import: "optional:configserver:http://localhost:8071/"
 
-  profiles:
-    active:
-      - "qa"
-
-springdoc:
-  swagger-ui:
-    path: /swagger-ui.html
-
-
-build:
-  version: 3.0
-
-accounts:
-  message: "Welcome to EazyBank accounts related local APIs"
-  contactDetails:
-    name: "Abhinav Devkar"
-    email: "abhinavdevkar@hotmail.com"
-  onCallSupport:
-    - 798465641190
-    - 900011000999
