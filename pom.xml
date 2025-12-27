@@ -97,7 +97,7 @@
                 <version>3.3.2</version>
                 <configuration>
                     <to>
-                        <image>abhinav7794/${project.artifactId}:s8</image>
+                        <image>abhinav7794/${project.artifactId}:s9</image>
                     </to>
                 </configuration>
             </plugin>
