@@ -61,9 +61,10 @@ public class CustomerController {
                                                                    @Pattern(regexp = "(^$|[0-9]{10})" , message = "Mobile number must be 10 digit.")
                                                                    String mobileNumber){
 
-        logger.debug("account - eazyBank-Correlation-Id found{} ",correlationId);
+        //logger.debug("account - eazyBank-Correlation-Id found{} ",correlationId);
+        logger.debug("fetchCustomerDetails method start");
        CustomerDetailsDto customerDetailsDto =  customerService.fetchCustomerDetails(mobileNumber,correlationId);
-
+        logger.debug("fetchCustomerDetails method end");
        return ResponseEntity.status(HttpStatus.OK).body(customerDetailsDto);
 
     }
